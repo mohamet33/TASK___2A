@@ -9,5 +9,7 @@ public class UsingBorderLayout {
         frame.add(title, BorderLayout.NORTH);
         Button rapButton = new Button("Rap Music");
         frame.add(rapButton, BorderLayout.SOUTH);
+        JButton gospelButton = new JButton("Gospel Music");
+        frame.add(gospelButton, BorderLayout.WEST);
     }
 }
